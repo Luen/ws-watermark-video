@@ -3,7 +3,7 @@
 # Express + ffmpeg video watermarker. ffmpeg is required at runtime (large);
 # keep Debian slim, avoid recommends, run as non-root with writable dirs.
 
-FROM node:26.13.1-bookworm-slim@sha256:5df79989ed685e09f0a98019db4cebfb22fb9df1a53c0161664a011f7ff6b0f1
+FROM node:26.15.1-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214
 
 WORKDIR /app
 
